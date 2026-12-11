@@ -33,6 +33,7 @@
     "error": "Tarkastuslokia ei voitu viedä."
   },
   "integrity": {
+    "noAccess": "Sinulla ei ole pääsyä tarkastuslokintarkistukseen.",
     "title": "Tarkistuslokin tarkistus",
     "intro": "Jokainen tarkistuslokimerkintä sisältää edellisen merkinnän hashin, joten muutettu tai poistettu merkintä katkaisee ketjun. Termix tarkistaa ketjun tunnin välein ja ilmoittaa asiasta kaikille ylläpitäjille, jos se katkeaa. Lataa uusin hash ajoittain ja säilytä se muualla: myöhemmin voit liittää sen tähän todistaaksesi, että mitään ei ole muutettu ennen uudelleenkirjoitusta.",
     "ok": "Ketju on ehjä",

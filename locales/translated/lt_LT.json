@@ -33,6 +33,7 @@
     "error": "Nepavyko eksportuoti audito žurnalo."
   },
   "integrity": {
+    "noAccess": "Neturite prieigos prie audito žurnalo tikrinimo.",
     "title": "Audito žurnalo patikra",
     "intro": "Kiekviena audito žurnalo įrašo eilutė turi ankstesniojo įrašo hash reikšmę, todėl pakeitus ar pašalinus įrašą grandinė nutrūksta. Termix patikrina grandinę kas valandą ir praneša visiems administratoriams, jei ji nutrūksta. Periodiškai atsisiųskite naujausią hash reikšmę ir saugokite ją kitur: vėliau galite įklijuoti ją čia, kad įrodytumėte, jog niekas prieš tai nebuvo perrašyta.",
     "ok": "Grandinė tvarkinga",

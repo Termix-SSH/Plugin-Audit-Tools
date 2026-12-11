@@ -33,6 +33,7 @@
     "error": "No s'ha pogut exportar el registre d'auditoria."
   },
   "integrity": {
+    "noAccess": "No teniu accés a la comprovació del registre d'auditoria.",
     "title": "Comprovació del registre d'auditoria",
     "intro": "Cada entrada del registre d'auditoria conté una empremta de l'anterior, de manera que si es modifica o s'elimina una entrada, es trenca la cadena. Termix la comprova cada hora i avisa tots els administradors quan es trenca. Descarrega l'empremta més recent de tant en tant i guarda-la en un altre lloc: més endavant podràs enganxar-la aquí per demostrar que res no s'ha modificat abans que es reescrigués.",
     "ok": "La cadena és intacta",

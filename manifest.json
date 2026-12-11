@@ -1,7 +1,7 @@
 {
   "id": "audit-tools",
   "name": "Audit Tools",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Send the audit log to your SIEM and export it as CSV or NDJSON.",
   "author": {
     "name": "Termix"

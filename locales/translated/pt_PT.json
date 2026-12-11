@@ -33,6 +33,7 @@
     "error": "Não foi possível exportar o registo de auditoria."
   },
   "integrity": {
+    "noAccess": "Não tem acesso à verificação do registo de auditoria.",
     "title": "Verificação do registo de auditoria",
     "intro": "Cada entrada do registo de auditoria contém um hash da entrada anterior, pelo que uma entrada alterada ou removida quebra a cadeia. O Termix verifica a cadeia de hora em hora e alerta todos os administradores quando esta se quebra. Faça o download do hash mais recente de vez em quando e guarde-o noutro local: mais tarde, pode colá-lo aqui para provar que nada antes dele foi reescrito.",
     "ok": "A cadeia está íntegra",

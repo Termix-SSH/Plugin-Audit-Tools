@@ -33,6 +33,7 @@
     "error": "Não foi possível exportar o log de auditoria."
   },
   "integrity": {
+    "noAccess": "Você não tem acesso à verificação do log de auditoria.",
     "title": "Verificação do registro de auditoria",
     "intro": "Cada entrada do registro de auditoria contém o hash da entrada anterior, de modo que qualquer alteração ou remoção quebra a cadeia. O Termix verifica isso a cada hora e alerta todos os administradores quando a cadeia é quebrada. Baixe o hash mais recente de tempos em tempos e guarde-o em outro local: mais tarde, você pode colá-lo aqui para provar que nada antes dele foi alterado.",
     "ok": "A cadeia está íntegra",

@@ -33,6 +33,7 @@
     "error": "Dnevnika pregleda ni bilo mogoče izvoziti."
   },
   "integrity": {
+    "noAccess": "Nimate dostopa do preverjanja dnevnika pregleda.",
     "title": "Preverjanje dnevnika pregleda",
     "intro": "Vsak vnos v dnevniku pregleda vsebuje hash prejšnjega vnosa, zato sprememba ali odstranitev vnosa prekine verigo. Termix jo preverja vsako uro in ob prekinitvi obvesti vse skrbnike. Občasno prenesite najnovejši hash in ga shranite drugje: kasneje ga lahko prilepite sem, da dokazujete, da pred njim ni bilo ničesar spremenjenega.",
     "ok": "Veriga je nedotaknjena",

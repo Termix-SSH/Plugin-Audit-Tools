@@ -1,5 +1,6 @@
 import { useState } from "react";
 import {
+  usePermission,
   useTranslation,
   type TermixApp,
 } from "@termix-ssh/plugin-sdk/frontend";
@@ -39,6 +40,7 @@ function createExportButtons(app: TermixApp) {
   return function ExportButtons(props: Record<string, unknown>) {
     const { t } = useTranslation();
     const [busy, setBusy] = useState(false);
+    const allowed = usePermission("export");
     const filters = (props.filters ?? {}) as ExportFilters;
 
     const run = async (format: Format) => {
@@ -65,6 +67,8 @@ function createExportButtons(app: TermixApp) {
         setBusy(false);
       }
     };
+
+    if (!allowed) return null;
 
     return (
       <div className="flex items-center gap-1">
@@ -103,11 +107,19 @@ export function activate(app: TermixApp): void {
     hostless: true,
     singleton: true,
   });
+  let canExport = false;
+  void app.hasPermission("export").then(
+    (allowed) => {
+      canExport = allowed;
+    },
+    () => {},
+  );
   app.registerPaletteEntry({
     id: "integrity",
     titleKey: "integrity.title",
     keywords: ["audit", "hash", "chain", "tamper", "integrity"],
     scope: "global",
+    when: () => canExport,
     run: (shell) => shell.openSingletonTab("integrity"),
   });
 }

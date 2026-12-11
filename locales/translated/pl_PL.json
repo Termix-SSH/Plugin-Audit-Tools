@@ -33,6 +33,7 @@
     "error": "Nie udało się wyeksportować dziennika audytu."
   },
   "integrity": {
+    "noAccess": "Nie masz dostępu do sprawdzania dziennika audytu.",
     "title": "Sprawdzenie dziennika audytu",
     "intro": "Każdy wpis w dzienniku audytu zawiera skrót haszujący poprzedniego wpisu, więc zmiana lub usunięcie wpisu przerywa łańcuch. Termix sprawdza go co godzinę i powiadamia wszystkich administratorów, gdy łańcuch ulegnie przerwaniu. Pobieraj najnowszy skrót od czasu do czasu i przechowuj go w innym miejscu: później możesz wkleić go tutaj, aby udowodnić, że nic przed nim nie zostało zmienione.",
     "ok": "Łańcuch jest nienaruszony",

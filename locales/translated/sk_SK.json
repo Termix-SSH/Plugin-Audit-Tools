@@ -33,6 +33,7 @@
     "error": "Nepodarilo sa exportovať auditný záznam."
   },
   "integrity": {
+    "noAccess": "Nemáte prístup k kontrole auditného denníka.",
     "title": "Kontrola auditného denníka",
     "intro": "Každý záznam v auditnom denníku obsahuje hash predchádzajúceho záznamu, takže zmena alebo odstránenie záznamu preruší reťazec. Termix ho kontroluje každú hodinu a upozorní všetkých správcov, ak dôjde k prerušeniu. Občas si stiahnite najnovší hash a uschovajte ho inde: neskôr ho môžete prilepiť sem, aby ste dokázali, že nič pred ním nebolo prepísané.",
     "ok": "Reťazec je v poriadku",

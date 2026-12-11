@@ -33,6 +33,7 @@
     "error": "Kunne ikke eksportere revisjonsloggen."
   },
   "integrity": {
+    "noAccess": "Du har ikke tilgang til sjekken av revisjonsloggen.",
     "title": "Sjekk av revisjonslogg",
     "intro": "Hver post i revisjonsloggen inneholder en hash av forrige post, slik at en endret eller fjernet post bryter kjeden. Termix sjekker dette hver time og varsler alle administratorer når kjeden brytes. Last ned den nyeste hashen av og til, og oppbevar den et annet sted: senere kan du lime den inn her for å bevise at ingenting før den ble omskrevet.",
     "ok": "Kjeden er intakt",

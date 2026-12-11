@@ -33,6 +33,7 @@
     "error": "Het auditlogboek kan niet worden geëxporteerd."
   },
   "integrity": {
+    "noAccess": "U heeft geen toegang tot de auditlogcontrole.",
     "title": "Auditlogcontrole",
     "intro": "Elke auditlogboekvermelding bevat een hash van de voorgaande, zodat een gewijzigde of verwijderde vermelding de keten verbroken. Termix controleert dit elk uur en waarschuwt alle beheerders bij een breuk. Download af en toe de nieuwste hash en bewaar deze op een andere locatie: later kun je deze hier plakken om te bewijzen dat niets ervoor is herschreven.",
     "ok": "De keten is intact",

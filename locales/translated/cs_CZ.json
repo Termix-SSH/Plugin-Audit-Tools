@@ -33,6 +33,7 @@
     "error": "Auditní protokol se nepodařilo exportovat."
   },
   "integrity": {
+    "noAccess": "Nemáte přístup k ověření protokolu auditu.",
     "title": "Kontrola protokolu auditů",
     "intro": "Každý záznam v protokolu auditů obsahuje hash předchozího záznamu, takže změna nebo odstranění záznamu přeruší řetězec. Termix jej kontroluje každou hodinu a upozorní všechny administrátory, pokud dojde k přerušení. Občas si stáhněte nejnovější hash a uložte jej na jiné místo: později jej můžete sem vložit, abyste prokázali, že nic před ním nebylo přepsáno.",
     "ok": "Řetězec je v pořádku",

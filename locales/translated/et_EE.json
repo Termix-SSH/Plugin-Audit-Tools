@@ -33,6 +33,7 @@
     "error": "Auditilogi eksportimine ei õnnestunud."
   },
   "integrity": {
+    "noAccess": "Teil pole juurdepääsu auditilogi kontrollile.",
     "title": "Auditlogi kontroll",
     "intro": "Iga auditilogi kirje sisaldab eelmise kirje hashi, nii et muudetud või eemaldatud kirje katkeb ahela terviklikkuse. Termix kontrollib seda iga tund ja teavitab kõiki administraatoreid, kui ahel katkeb. Laadi uusim hash aeg-ajalt alla ja hoia seda mujal: hiljem saad selle siia kleebida, et tõestada, et midagi enne seda ei ole ümber kirjutatud.",
     "ok": "Ahel on terviklik",

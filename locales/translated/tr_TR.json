@@ -33,6 +33,7 @@
     "error": "Denetim günlüğü dışa aktarılamadı."
   },
   "integrity": {
+    "noAccess": "Denetim günlüğü kontrolüne erişiminiz yok.",
     "title": "Denetim günlüğü kontrolü",
     "intro": "Her denetim günlüğü girdisi, kendinden öncekinin karma değerini taşır; böylece değiştirilmiş veya kaldırılmış bir girdi zinciri bozar. Termix bunu her saat kontrol eder ve bozulduğunda tüm yöneticilere uyarı gönderir. En yeni karma değerini ara sıra indirip başka bir yerde saklayın: daha sonra buraya yapıştırarak, o tarihten önce hiçbir şeyin yeniden yazılmadığını kanıtlayabilirsiniz.",
     "ok": "Zincir sağlam",

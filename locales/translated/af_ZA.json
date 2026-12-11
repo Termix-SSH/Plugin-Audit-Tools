@@ -33,6 +33,7 @@
     "error": "Kon nie die ouditlogboek eksporteer nie."
   },
   "integrity": {
+    "noAccess": "U het nie toegang tot die ouditlogtoets nie.",
     "title": "Ouditlogtoets",
     "intro": "Elke ouditloginskrywing bevat 'n hash van die vorige een, sodat 'n veranderde of verwyderde inskrywing die ketting breek. Termix toets dit elke uur en waarsku elke bestuurder wanneer dit breek. Laai die nuutste hash af en stoor dit elders: later kan jy dit hier plak om te bewys dat niks voor dit herskryf is nie.",
     "ok": "Die ketting is ongeskonde",

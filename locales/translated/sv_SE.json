@@ -33,6 +33,7 @@
     "error": "Kunde inte exportera granskningsloggen."
   },
   "integrity": {
+    "noAccess": "Du har inte åtkomst till granskningen av granskningsloggen.",
     "title": "Granskning av loggkontroll",
     "intro": "Varje post i granskningsloggen innehåller en hash av den föregående, så en ändrad eller borttagen post bryter kedjan. Termix kontrollerar detta varje timme och varnar alla administratörer om kedjan bryts. Ladda ner den senaste hashen då och då och spara den på en annan plats: senare kan du klistra in den här för att bevisa att inget före den har ändrats.",
     "ok": "Kedjan är intakt",

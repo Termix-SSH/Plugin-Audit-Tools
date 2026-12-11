@@ -33,6 +33,7 @@
     "error": "Tidak dapat mengekspor log audit."
   },
   "integrity": {
+    "noAccess": "Anda tidak memiliki akses ke pemeriksaan log audit.",
     "title": "Audit log check",
     "intro": "Setiap entri log audit membawa hash dari entri sebelumnya, sehingga entri yang diubah atau dihapus akan memutus rantai. Termix memeriksa ini setiap jam dan memberi tahu setiap admin saat rantai terputus. Unduh hash terbaru sesekali dan simpan di tempat lain: nanti Anda bisa menempelkannya di sini untuk membuktikan bahwa tidak ada yang diubah sebelum ditulis ulang.",
     "ok": "Rantai utuh",

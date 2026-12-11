@@ -36,6 +36,7 @@ describe(`${manifest.id} activate`, () => {
     rendered = await renderWithApp(plugin, {
       manifest,
       locales,
+      permissions: ["audit-tools.export"],
       api: { get } as never,
     });
 
@@ -54,6 +55,7 @@ describe(`${manifest.id} activate`, () => {
     rendered = await renderWithApp(plugin, {
       manifest,
       locales,
+      permissions: ["audit-tools.export"],
       api: { get } as never,
     });
     rendered.renderSlot("audit.toolbar", { filters: { action: "login" } });
@@ -68,16 +70,29 @@ describe(`${manifest.id} activate`, () => {
 });
 
 describe("palette", () => {
-  it("opens the audit log check from the palette", () => {
-    const entries: Array<{ id: string; run: (shell: unknown) => void }> = [];
-    plugin.activate({
-      registerSlotContribution: vi.fn(),
-      registerTab: vi.fn(),
-      registerPaletteEntry: (entry: never) => entries.push(entry),
-    } as never);
-    const shell = { openSingletonTab: vi.fn() };
-    expect(entries.map((e) => e.id)).toEqual(["integrity"]);
-    entries[0].run(shell);
-    expect(shell.openSingletonTab).toHaveBeenCalledWith("integrity");
-  });
+  it.each([true, false])(
+    "offers the audit log check when export access is %s",
+    async (allowed) => {
+      const entries: Array<{
+        id: string;
+        when: () => boolean;
+        run: (shell: unknown) => void;
+      }> = [];
+      plugin.activate({
+        hasPermission: vi.fn().mockResolvedValue(allowed),
+        registerSlotContribution: vi.fn(),
+        registerTab: vi.fn(),
+        registerPaletteEntry: (entry: never) => entries.push(entry),
+      } as never);
+      await Promise.resolve();
+
+      const shell = { openSingletonTab: vi.fn() };
+      expect(entries.map((e) => e.id)).toEqual(["integrity"]);
+      expect(entries[0].when()).toBe(allowed);
+      if (allowed) {
+        entries[0].run(shell);
+        expect(shell.openSingletonTab).toHaveBeenCalledWith("integrity");
+      }
+    },
+  );
 });

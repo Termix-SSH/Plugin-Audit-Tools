@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1
+
+### Fixed
+
+- The audit log check only loads for users with export access
+
 ## 1.2.0
 
 ### Added

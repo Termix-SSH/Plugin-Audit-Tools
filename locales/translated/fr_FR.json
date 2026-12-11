@@ -33,6 +33,7 @@
     "error": "Impossible d'exporter le journal d'audit."
   },
   "integrity": {
+    "noAccess": "Vous n'avez pas accès à la vérification du journal d'audit.",
     "title": "Vérification du journal d'audit",
     "intro": "Chaque entrée du journal d'audit contient le hachage de l'entrée précédente, de sorte qu'une entrée modifiée ou supprimée brise la chaîne. Termix la vérifie chaque heure et alerte tous les administrateurs en cas de rupture. Téléchargez régulièrement le dernier hachage et conservez-le ailleurs : vous pourrez ensuite le coller ici pour prouver qu'aucune modification n'a eu lieu avant cette date.",
     "ok": "La chaîne est intacte",

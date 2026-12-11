@@ -33,6 +33,7 @@
     "error": "Das Audit-Protokoll konnte nicht exportiert werden."
   },
   "integrity": {
+    "noAccess": "Sie haben keinen Zugriff auf die Prüfung des Audit-Logs.",
     "title": "Prüfung des Audit-Logs",
     "intro": "Jeder Eintrag im Audit-Log enthält einen Hash des vorherigen Eintrags. Wird ein Eintrag geändert oder entfernt, wird die Kette unterbrochen. Termix prüft dies stündlich und benachrichtigt alle Administratoren bei einer Unterbrechung. Laden Sie den neuesten Hash von Zeit zu Zeit herunter und bewahren Sie ihn an einem anderen Ort auf: Später können Sie ihn hier einfügen, um nachzuweisen, dass nichts vor ihm geändert wurde.",
     "ok": "Die Kette ist intakt",

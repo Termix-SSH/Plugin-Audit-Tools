@@ -12,6 +12,7 @@ import {
   TextAreaField,
 } from "@termix-ssh/plugin-sdk/ui";
 import {
+  usePermission,
   useTranslation,
   type TermixApp,
 } from "@termix-ssh/plugin-sdk/frontend";
@@ -62,6 +63,7 @@ function downloadHead(result: PluginAuditChainResult): void {
 export function createIntegrityTab(app: TermixApp) {
   return function IntegrityTab() {
     const { t } = useTranslation();
+    const allowed = usePermission("export");
     const [result, setResult] = useState<PluginAuditChainResult | null>(null);
     const [loaded, setLoaded] = useState(false);
     const [failed, setFailed] = useState(false);
@@ -86,8 +88,8 @@ export function createIntegrityTab(app: TermixApp) {
     }, []);
 
     useEffect(() => {
-      void load();
-    }, [load]);
+      if (allowed) void load();
+    }, [allowed, load]);
 
     async function checkNow() {
       setBusy(true);
@@ -122,6 +124,8 @@ export function createIntegrityTab(app: TermixApp) {
         setBusy(false);
       }
     }
+
+    if (!allowed) return <NoticePanel title={t("integrity.noAccess")} />;
 
     let status;
     if (!loaded) {

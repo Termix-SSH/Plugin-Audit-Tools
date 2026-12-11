@@ -33,6 +33,7 @@
     "error": "Kunne ikke eksportere auditloggen."
   },
   "integrity": {
+    "noAccess": "Du har ikke adgang til tjekket af revisionsloggen.",
     "title": "Tjek af revisionslog",
     "intro": "Hver post i revisionsloggen indeholder en hash af den foregående, så en ændret eller fjernet post bryder kæden. Termix tjekker dette hver time og varsler alle administratorer, hvis kæden brydes. Download den nyeste hash nu og da og gem den et andet sted: senere kan du indsætte den her for at bevise, at intet før den er blevet omskrevet.",
     "ok": "Kæden er intakt",

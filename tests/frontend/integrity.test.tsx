@@ -2,10 +2,12 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 
 const h = vi.hoisted(() => ({
+  allowed: vi.fn(() => true),
   pass: (props: { children?: unknown }) => props.children as never,
 }));
 
 vi.mock("@termix-ssh/plugin-sdk/frontend", () => ({
+  usePermission: h.allowed,
   useTranslation: () => ({
     t: (key: string, values?: Record<string, unknown>) =>
       values ? `${key} ${JSON.stringify(values)}` : key,
@@ -73,6 +75,7 @@ function app(post = vi.fn()) {
 
 beforeEach(() => {
   vi.clearAllMocks();
+  h.allowed.mockReturnValue(true);
 });
 
 describe("readPastedHead", () => {
@@ -88,6 +91,15 @@ describe("readPastedHead", () => {
 });
 
 describe("IntegrityTab", () => {
+  it("does not request the audit chain without export access", () => {
+    h.allowed.mockReturnValue(false);
+    const get = vi.fn(async () => ({ data: { result: good } }));
+    const Tab = createIntegrityTab({ api: { get } } as never);
+    render(<Tab />);
+    expect(screen.getByText("integrity.noAccess")).toBeTruthy();
+    expect(get).not.toHaveBeenCalled();
+  });
+
   it("shows the last check and the newest head", async () => {
     const Tab = createIntegrityTab(app());
     render(<Tab />);

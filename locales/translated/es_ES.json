@@ -33,6 +33,7 @@
     "error": "No se ha podido exportar el registro de auditoría."
   },
   "integrity": {
+    "noAccess": "No tienes acceso a la comprobación del registro de auditoría.",
     "title": "Comprobación del registro de auditoría",
     "intro": "Cada entrada del registro de auditoría contiene el hash de la anterior, por lo que si se modifica o elimina una entrada, se rompe la cadena. Termix la comprueba cada hora y alerta a todos los administradores cuando se rompe. Descarga el hash más reciente de vez en cuando y guárdalo en otro lugar: más adelante podrás pegarlo aquí para demostrar que nada anterior fue reescrito.",
     "ok": "La cadena es válida",

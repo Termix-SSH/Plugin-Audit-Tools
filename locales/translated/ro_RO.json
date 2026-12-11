@@ -33,6 +33,7 @@
     "error": "Nu s-a putut exporta jurnalul de audit."
   },
   "integrity": {
+    "noAccess": "Nu aveți acces la verificarea jurnalului de audit.",
     "title": "Verificare jurnal de audit",
     "intro": "Fiecare intrare din jurnalul de audit conține un hash al celei anterioare, astfel încât o intrare modificată sau ștearsă rupe lanțul. Termix verifică acest lucru la fiecare oră și notifică toți administratorii când lanțul este rupt. Descărcați cel mai recent hash din când în când și păstrați-l într-un loc sigur: mai târziu îl puteți lipi aici pentru a dovedi că nimic dinainte nu a fost rescris.",
     "ok": "Lanțul este intact",

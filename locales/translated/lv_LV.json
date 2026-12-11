@@ -33,6 +33,7 @@
     "error": "Neizdevās eksportēt revīzijas žurnālu."
   },
   "integrity": {
+    "noAccess": "Jums nav piekļuves revīzijas žurnāla pārbaudei.",
     "title": "Reģistrācijas žurnāla pārbaude",
     "intro": "Katrs reģistrācijas žurnāla ieraksts satur iepriekšējā ieraksta hash vērtību, tāpēc mainīts vai dzēsts ieraksts pārtrauc ķēdi. Termix to pārbauda katru stundu un brīdina visus administratorus, ja ķēde tiek pārtraukta. Laiku pa laikam lejupielādējiet jaunāko hash vērtību un glabājiet to citur: vēlāk jūs varat to ielīmēt šeit, lai pierādītu, ka nekas pirms tās nav pārrakstīts.",
     "ok": "Ķēde ir vesela",
